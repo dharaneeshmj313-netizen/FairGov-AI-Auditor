@@ -1,0 +1,17 @@
+/* FairGov AI Auditor - custom UI polish */
+html { scroll-behavior: smooth; }
+body { min-height: 100vh; }
+.glass { background: rgba(255,255,255,.88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.dark .glass { background: rgba(15,23,42,.88); }
+.card-hover { transition: transform .2s ease, box-shadow .2s ease; }
+.card-hover:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(15,23,42,.08); }
+.animate-fade-in { animation: fadeIn .35s ease both; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
+.spinner { width:38px; height:38px; border:4px solid #e5e7eb; border-top-color:#14b8a6; border-radius:50%; animation:spin .8s linear infinite; }
+@keyframes spin { to { transform:rotate(360deg); } }
+.progress-bar-animate { transition: width .35s ease; }
+.drop-active { border-color:#14b8a6 !important; background:rgba(20,184,166,.06) !important; }
+button, a, input, select { outline-color:#14b8a6; }
+::-webkit-scrollbar { width: 9px; }
+::-webkit-scrollbar-thumb { background:#cbd5e1; border-radius:999px; }
+.dark ::-webkit-scrollbar-thumb { background:#475569; }

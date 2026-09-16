@@ -1,0 +1,11 @@
+id,race,sex,income,approved
+1,majority,F,82000,1
+2,minority,M,54000,0
+3,majority,M,71000,1
+4,minority,F,68000,1
+5,minority,M,47000,0
+6,majority,F,93000,1
+7,minority,F,61000,0
+8,majority,M,76000,1
+9,minority,M,72000,1
+10,majority,F,58000,0
